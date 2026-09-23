@@ -21,7 +21,7 @@ Whisper runs significantly faster using GPU acceleration.
 
 ---
 
-## Step 2: Install Dependencies
+## Step 2: Install and run Dependencies
 
 In the first code cell, run the following commands to install and run OpenAI Whisper and `ffmpeg` (required for processing audio formats):
 
